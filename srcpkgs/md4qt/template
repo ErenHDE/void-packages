@@ -1,0 +1,17 @@
+# Template file for 'md4qt'
+pkgname=md4qt
+version=5.4.4
+revision=1
+build_style=cmake
+hostmakedepends="extra-cmake-modules qt6-base"
+makedepends="qt6-base-devel"
+short_desc="C++ library for parsing Markdown"
+maintainer="ErenHDE <erenozturkhde@gmail.com>"
+license="MIT"
+homepage="https://invent.kde.org/libraries/md4qt"
+distfiles="${KDE_SITE}/md4qt/${version}/md4qt-${version}.tar.xz"
+checksum=a105abe8bdb24dcf7418670a62ae0a9f45107fa1ec315f01b32a7cd32b9de787
+
+post_install() {
+	vlicense LICENSES/MIT.txt
+}
